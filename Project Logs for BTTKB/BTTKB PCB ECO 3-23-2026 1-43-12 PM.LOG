@@ -1,0 +1,1410 @@
+Added Component: Designator=B1(1066_KEY)
+Add component (AddParameter): Name = "Copyright"; Value = "Copyright (C) 2025 Ultra Librarian. All rights reserved."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Keystone Electronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "1066"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C1(0805CAP)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VoltageRating"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C2(0805CAP)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VoltageRating"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C3(0805CAP)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VoltageRating"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C4(0805CAP)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VoltageRating"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C5(0805CAP)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VoltageRating"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C6(0805CAP)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VoltageRating"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C7(0805CAP)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VoltageRating"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C8(0805CAP)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VoltageRating"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C9(0805CAP)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0.1uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VoltageRating"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J1(CONN_USB1055_GCT)
+Add component (AddParameter): Name = "Copyright"; Value = "Copyright (C) 2025 Ultra Librarian. All rights reserved."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Global Connector Technology"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "USB1055-GF-L-A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = "RefDes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type"; VariantName = "[No Variations]"
+Added Component: Designator=P1(HDR1X6)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=P2(HDR1X7)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=Q1(E3)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "TO, Flat Index; 3 In-Line, Axial Leads; Body Dia. 4.6mm; Lead Dia. 0.5 mm (max)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "E3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "1995/1996"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=Q2(E3)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "TO, Flat Index; 3 In-Line, Axial Leads; Body Dia. 4.6mm; Lead Dia. 0.5 mm (max)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "E3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "1995/1996"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=R1(0805RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "330"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2(0805RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "330"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R3(0805RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "330"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R4(0603RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R5(0603RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R6(0603RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R7(0603RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R8(0805RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R9(0805RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R10(0402RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R11(0402RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R12(0402RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R13(0402RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R14(0402RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R15(0402RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R16(0402RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R17(0402RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R18(0402RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R19(0402RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R20(0402RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R21(0402RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R22(0402RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R23(0402RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R24(0402RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R25(0805RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R26(0805RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2.0k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R27(0805RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "330"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R28(0603RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R29(0805RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R30(0805RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R31(0805RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R32(0805RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R33(0805RES)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=SW1(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW2(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW3(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW4(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW5(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW6(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW7(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW8(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW9(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW10(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW11(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW12(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW13(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW14(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW15(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW16(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW17(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW18(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW19(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW20(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW21(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW22(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW23(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW24(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW25(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW26(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW27(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW28(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW29(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW30(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW31(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW32(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW33(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW34(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW35(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW36(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW37(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW38(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW39(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW40(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW41(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW42(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW43(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW44(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW45(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW46(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW47(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW48(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW49(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW50(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW51(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW52(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW53(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW54(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW55(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW56(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW57(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW58(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW59(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW60(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW61(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW62(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW63(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW64(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW65(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW66(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW67(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW68(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW69(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW70(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=SW71(SKQGABE010_ALPS)
+Add component (AddParameter): Name = "Manufacturer"; Value = "Alps Electric"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer P/N"; Value = "SKQGABE010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "22.26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vendor P/N"; Value = "C115351"; VariantName = "[No Variations]"
+Added Component: Designator=U1(LQFP64-10x10mm_STM)
+Add component (AddParameter): Name = "Copyright"; Value = "Copyright (C) 2025 Ultra Librarian. All rights reserved."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "STMicroelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "STM32L476RGT6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = "RefDes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type"; VariantName = "[No Variations]"
+Added Component: Designator=U2(SOP_TSOT23-5L_STM)
+Add component (AddParameter): Name = "Copyright"; Value = "Copyright (C) 2025 Ultra Librarian. All rights reserved."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "STMicroelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "STC4054GR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = "RefDes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type"; VariantName = "[No Variations]"
+Added Component: Designator=U3(DBV0005A-IPC_A)
+Add component (AddParameter): Name = "Copyright"; Value = "Copyright (C) 2025 Ultra Librarian. All rights reserved."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "TLV77333PDBVR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = "RefDes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TYPE"; Value = "TYPE"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=3V3 Pin=C1-2
+Added Pin To Net: NetName=3V3 Pin=C2-2
+Added Pin To Net: NetName=3V3 Pin=C5-2
+Added Pin To Net: NetName=3V3 Pin=C8-2
+Added Pin To Net: NetName=3V3 Pin=P1-6
+Added Pin To Net: NetName=3V3 Pin=P2-5
+Added Pin To Net: NetName=3V3 Pin=R10-2
+Added Pin To Net: NetName=3V3 Pin=R11-2
+Added Pin To Net: NetName=3V3 Pin=R12-2
+Added Pin To Net: NetName=3V3 Pin=R13-2
+Added Pin To Net: NetName=3V3 Pin=R14-2
+Added Pin To Net: NetName=3V3 Pin=R15-2
+Added Pin To Net: NetName=3V3 Pin=R16-2
+Added Pin To Net: NetName=3V3 Pin=R17-2
+Added Pin To Net: NetName=3V3 Pin=R18-2
+Added Pin To Net: NetName=3V3 Pin=R19-2
+Added Pin To Net: NetName=3V3 Pin=R20-2
+Added Pin To Net: NetName=3V3 Pin=R21-2
+Added Pin To Net: NetName=3V3 Pin=R22-2
+Added Pin To Net: NetName=3V3 Pin=R23-2
+Added Pin To Net: NetName=3V3 Pin=R24-2
+Added Pin To Net: NetName=3V3 Pin=U1-1
+Added Pin To Net: NetName=3V3 Pin=U1-13
+Added Pin To Net: NetName=3V3 Pin=U1-19
+Added Pin To Net: NetName=3V3 Pin=U1-32
+Added Pin To Net: NetName=3V3 Pin=U1-48
+Added Pin To Net: NetName=3V3 Pin=U1-64
+Added Pin To Net: NetName=3V3 Pin=U3-5
+Added Net: Name=3V3
+Added Pin To Net: NetName=BT_CTS Pin=P2-2
+Added Pin To Net: NetName=BT_CTS Pin=U1-35
+Added Net: Name=BT_CTS
+Added Pin To Net: NetName=BT_MOD Pin=P2-1
+Added Pin To Net: NetName=BT_MOD Pin=U1-62
+Added Net: Name=BT_MOD
+Added Pin To Net: NetName=BT_RTS Pin=P2-6
+Added Pin To Net: NetName=BT_RTS Pin=U1-34
+Added Net: Name=BT_RTS
+Added Pin To Net: NetName=BT_RXI Pin=P2-4
+Added Pin To Net: NetName=BT_RXI Pin=U1-29
+Added Net: Name=BT_RXI
+Added Pin To Net: NetName=BT_TXO Pin=P2-3
+Added Pin To Net: NetName=BT_TXO Pin=U1-30
+Added Net: Name=BT_TXO
+Added Pin To Net: NetName=COL_1 Pin=R10-1
+Added Pin To Net: NetName=COL_1 Pin=SW1-4
+Added Pin To Net: NetName=COL_1 Pin=U1-25
+Added Net: Name=COL_1
+Added Pin To Net: NetName=COL_2 Pin=R11-1
+Added Pin To Net: NetName=COL_2 Pin=SW2-4
+Added Pin To Net: NetName=COL_2 Pin=U1-37
+Added Net: Name=COL_2
+Added Pin To Net: NetName=COL_3 Pin=R12-1
+Added Pin To Net: NetName=COL_3 Pin=SW3-4
+Added Pin To Net: NetName=COL_3 Pin=U1-38
+Added Net: Name=COL_3
+Added Pin To Net: NetName=COL_4 Pin=R13-1
+Added Pin To Net: NetName=COL_4 Pin=SW4-4
+Added Pin To Net: NetName=COL_4 Pin=U1-39
+Added Net: Name=COL_4
+Added Pin To Net: NetName=COL_5 Pin=R14-1
+Added Pin To Net: NetName=COL_5 Pin=SW5-4
+Added Pin To Net: NetName=COL_5 Pin=U1-40
+Added Net: Name=COL_5
+Added Pin To Net: NetName=COL_6 Pin=R15-1
+Added Pin To Net: NetName=COL_6 Pin=SW6-4
+Added Pin To Net: NetName=COL_6 Pin=U1-51
+Added Net: Name=COL_6
+Added Pin To Net: NetName=COL_7 Pin=R16-1
+Added Pin To Net: NetName=COL_7 Pin=SW7-4
+Added Pin To Net: NetName=COL_7 Pin=U1-52
+Added Net: Name=COL_7
+Added Pin To Net: NetName=COL_8 Pin=R17-1
+Added Pin To Net: NetName=COL_8 Pin=SW8-4
+Added Pin To Net: NetName=COL_8 Pin=U1-53
+Added Net: Name=COL_8
+Added Pin To Net: NetName=COL_9 Pin=R18-1
+Added Pin To Net: NetName=COL_9 Pin=SW9-4
+Added Pin To Net: NetName=COL_9 Pin=U1-26
+Added Net: Name=COL_9
+Added Pin To Net: NetName=COL_10 Pin=R19-1
+Added Pin To Net: NetName=COL_10 Pin=SW10-4
+Added Pin To Net: NetName=COL_10 Pin=U1-27
+Added Net: Name=COL_10
+Added Pin To Net: NetName=COL_11 Pin=R20-1
+Added Pin To Net: NetName=COL_11 Pin=SW11-4
+Added Pin To Net: NetName=COL_11 Pin=U1-28
+Added Net: Name=COL_11
+Added Pin To Net: NetName=COL_12 Pin=R21-1
+Added Pin To Net: NetName=COL_12 Pin=SW12-4
+Added Pin To Net: NetName=COL_12 Pin=U1-56
+Added Net: Name=COL_12
+Added Pin To Net: NetName=COL_13 Pin=R22-1
+Added Pin To Net: NetName=COL_13 Pin=SW13-4
+Added Pin To Net: NetName=COL_13 Pin=U1-57
+Added Net: Name=COL_13
+Added Pin To Net: NetName=COL_14 Pin=R23-1
+Added Pin To Net: NetName=COL_14 Pin=SW14-4
+Added Pin To Net: NetName=COL_14 Pin=U1-58
+Added Net: Name=COL_14
+Added Pin To Net: NetName=COL_15 Pin=R24-1
+Added Pin To Net: NetName=COL_15 Pin=SW15-4
+Added Pin To Net: NetName=COL_15 Pin=U1-59
+Added Net: Name=COL_15
+Added Pin To Net: NetName=D_N Pin=J1-2
+Added Pin To Net: NetName=D_N Pin=U1-44
+Added Net: Name=D_N
+Added Pin To Net: NetName=D_P Pin=J1-3
+Added Pin To Net: NetName=D_P Pin=U1-45
+Added Net: Name=D_P
+Added Pin To Net: NetName=GND Pin=B1-1
+Added Pin To Net: NetName=GND Pin=C1-1
+Added Pin To Net: NetName=GND Pin=C2-1
+Added Pin To Net: NetName=GND Pin=C3-1
+Added Pin To Net: NetName=GND Pin=C4-1
+Added Pin To Net: NetName=GND Pin=C5-1
+Added Pin To Net: NetName=GND Pin=C6-1
+Added Pin To Net: NetName=GND Pin=C7-1
+Added Pin To Net: NetName=GND Pin=C8-1
+Added Pin To Net: NetName=GND Pin=C9-1
+Added Pin To Net: NetName=GND Pin=J1-4
+Added Pin To Net: NetName=GND Pin=J1-5
+Added Pin To Net: NetName=GND Pin=J1-6
+Added Pin To Net: NetName=GND Pin=P1-4
+Added Pin To Net: NetName=GND Pin=P2-7
+Added Pin To Net: NetName=GND Pin=Q1-3
+Added Pin To Net: NetName=GND Pin=R4-1
+Added Pin To Net: NetName=GND Pin=R5-1
+Added Pin To Net: NetName=GND Pin=R6-1
+Added Pin To Net: NetName=GND Pin=R9-1
+Added Pin To Net: NetName=GND Pin=R26-2
+Added Pin To Net: NetName=GND Pin=R29-2
+Added Pin To Net: NetName=GND Pin=R32-2
+Added Pin To Net: NetName=GND Pin=R33-1
+Added Pin To Net: NetName=GND Pin=U1-12
+Added Pin To Net: NetName=GND Pin=U1-18
+Added Pin To Net: NetName=GND Pin=U1-31
+Added Pin To Net: NetName=GND Pin=U1-47
+Added Pin To Net: NetName=GND Pin=U1-63
+Added Pin To Net: NetName=GND Pin=U2-2
+Added Pin To Net: NetName=GND Pin=U3-2
+Added Net: Name=GND
+Added Pin To Net: NetName=LED1 Pin=R1-2
+Added Pin To Net: NetName=LED1 Pin=U1-20
+Added Net: Name=LED1
+Added Pin To Net: NetName=LED2 Pin=R2-2
+Added Pin To Net: NetName=LED2 Pin=U1-21
+Added Net: Name=LED2
+Added Pin To Net: NetName=LED3 Pin=R3-2
+Added Pin To Net: NetName=LED3 Pin=U1-22
+Added Net: Name=LED3
+Added Pin To Net: NetName=MEAS_EN Pin=Q1-2
+Added Pin To Net: NetName=MEAS_EN Pin=R29-1
+Added Pin To Net: NetName=MEAS_EN Pin=U1-61
+Added Net: Name=MEAS_EN
+Added Pin To Net: NetName=NetB1_2 Pin=B1-2
+Added Pin To Net: NetName=NetB1_2 Pin=C7-2
+Added Pin To Net: NetName=NetB1_2 Pin=R7-1
+Added Pin To Net: NetName=NetB1_2 Pin=R25-1
+Added Pin To Net: NetName=NetB1_2 Pin=U3-1
+Added Pin To Net: NetName=NetB1_2 Pin=U3-3
+Added Net: Name=NetB1_2
+Added Pin To Net: NetName=NetC9_2 Pin=C9-2
+Added Pin To Net: NetName=NetC9_2 Pin=Q2-1
+Added Pin To Net: NetName=NetC9_2 Pin=R31-1
+Added Net: Name=NetC9_2
+Added Pin To Net: NetName=NetQ1_1 Pin=Q1-1
+Added Pin To Net: NetName=NetQ1_1 Pin=Q2-2
+Added Pin To Net: NetName=NetQ1_1 Pin=R30-1
+Added Net: Name=NetQ1_1
+Added Pin To Net: NetName=NetQ2_3 Pin=Q2-3
+Added Pin To Net: NetName=NetQ2_3 Pin=R7-2
+Added Pin To Net: NetName=NetQ2_3 Pin=R30-2
+Added Net: Name=NetQ2_3
+Added Pin To Net: NetName=NetR1_1 Pin=R1-1
+Added Pin To Net: NetName=NetR1_1 Pin=R4-2
+Added Net: Name=NetR1_1
+Added Pin To Net: NetName=NetR2_1 Pin=R2-1
+Added Pin To Net: NetName=NetR2_1 Pin=R5-2
+Added Net: Name=NetR2_1
+Added Pin To Net: NetName=NetR3_1 Pin=R3-1
+Added Pin To Net: NetName=NetR3_1 Pin=R6-2
+Added Net: Name=NetR3_1
+Added Pin To Net: NetName=NetR25_2 Pin=R25-2
+Added Pin To Net: NetName=NetR25_2 Pin=U2-3
+Added Net: Name=NetR25_2
+Added Pin To Net: NetName=NetR26_1 Pin=R26-1
+Added Pin To Net: NetName=NetR26_1 Pin=U2-5
+Added Net: Name=NetR26_1
+Added Pin To Net: NetName=NetR27_1 Pin=R27-1
+Added Pin To Net: NetName=NetR27_1 Pin=R28-1
+Added Net: Name=NetR27_1
+Added Pin To Net: NetName=NetR28_2 Pin=R28-2
+Added Pin To Net: NetName=NetR28_2 Pin=U2-1
+Added Net: Name=NetR28_2
+Added Pin To Net: NetName=NetR33_2 Pin=R33-2
+Added Pin To Net: NetName=NetR33_2 Pin=U1-60
+Added Net: Name=NetR33_2
+Added Pin To Net: NetName=NetSW1_2 Pin=SW1-2
+Added Pin To Net: NetName=NetSW1_2 Pin=SW16-4
+Added Net: Name=NetSW1_2
+Added Pin To Net: NetName=NetSW2_2 Pin=SW2-2
+Added Pin To Net: NetName=NetSW2_2 Pin=SW17-4
+Added Net: Name=NetSW2_2
+Added Pin To Net: NetName=NetSW3_2 Pin=SW3-2
+Added Pin To Net: NetName=NetSW3_2 Pin=SW18-4
+Added Net: Name=NetSW3_2
+Added Pin To Net: NetName=NetSW4_2 Pin=SW4-2
+Added Pin To Net: NetName=NetSW4_2 Pin=SW19-4
+Added Net: Name=NetSW4_2
+Added Pin To Net: NetName=NetSW5_2 Pin=SW5-2
+Added Pin To Net: NetName=NetSW5_2 Pin=SW20-4
+Added Net: Name=NetSW5_2
+Added Pin To Net: NetName=NetSW6_2 Pin=SW6-2
+Added Pin To Net: NetName=NetSW6_2 Pin=SW21-4
+Added Net: Name=NetSW6_2
+Added Pin To Net: NetName=NetSW7_2 Pin=SW7-2
+Added Pin To Net: NetName=NetSW7_2 Pin=SW22-4
+Added Net: Name=NetSW7_2
+Added Pin To Net: NetName=NetSW8_2 Pin=SW8-2
+Added Pin To Net: NetName=NetSW8_2 Pin=SW23-4
+Added Net: Name=NetSW8_2
+Added Pin To Net: NetName=NetSW9_2 Pin=SW9-2
+Added Pin To Net: NetName=NetSW9_2 Pin=SW24-4
+Added Net: Name=NetSW9_2
+Added Pin To Net: NetName=NetSW10_2 Pin=SW10-2
+Added Pin To Net: NetName=NetSW10_2 Pin=SW25-4
+Added Net: Name=NetSW10_2
+Added Pin To Net: NetName=NetSW11_2 Pin=SW11-2
+Added Pin To Net: NetName=NetSW11_2 Pin=SW26-4
+Added Net: Name=NetSW11_2
+Added Pin To Net: NetName=NetSW12_2 Pin=SW12-2
+Added Pin To Net: NetName=NetSW12_2 Pin=SW27-4
+Added Net: Name=NetSW12_2
+Added Pin To Net: NetName=NetSW13_2 Pin=SW13-2
+Added Pin To Net: NetName=NetSW13_2 Pin=SW28-4
+Added Net: Name=NetSW13_2
+Added Pin To Net: NetName=NetSW14_2 Pin=SW14-2
+Added Pin To Net: NetName=NetSW14_2 Pin=SW29-4
+Added Net: Name=NetSW14_2
+Added Pin To Net: NetName=NetSW15_2 Pin=SW15-2
+Added Pin To Net: NetName=NetSW15_2 Pin=SW30-4
+Added Net: Name=NetSW15_2
+Added Pin To Net: NetName=NetSW16_2 Pin=SW16-2
+Added Pin To Net: NetName=NetSW16_2 Pin=SW31-4
+Added Net: Name=NetSW16_2
+Added Pin To Net: NetName=NetSW17_2 Pin=SW17-2
+Added Pin To Net: NetName=NetSW17_2 Pin=SW32-4
+Added Net: Name=NetSW17_2
+Added Pin To Net: NetName=NetSW18_2 Pin=SW18-2
+Added Pin To Net: NetName=NetSW18_2 Pin=SW33-4
+Added Net: Name=NetSW18_2
+Added Pin To Net: NetName=NetSW19_2 Pin=SW19-2
+Added Pin To Net: NetName=NetSW19_2 Pin=SW34-4
+Added Net: Name=NetSW19_2
+Added Pin To Net: NetName=NetSW20_2 Pin=SW20-2
+Added Pin To Net: NetName=NetSW20_2 Pin=SW35-4
+Added Net: Name=NetSW20_2
+Added Pin To Net: NetName=NetSW21_2 Pin=SW21-2
+Added Pin To Net: NetName=NetSW21_2 Pin=SW36-4
+Added Net: Name=NetSW21_2
+Added Pin To Net: NetName=NetSW22_2 Pin=SW22-2
+Added Pin To Net: NetName=NetSW22_2 Pin=SW37-4
+Added Net: Name=NetSW22_2
+Added Pin To Net: NetName=NetSW23_2 Pin=SW23-2
+Added Pin To Net: NetName=NetSW23_2 Pin=SW38-4
+Added Net: Name=NetSW23_2
+Added Pin To Net: NetName=NetSW24_2 Pin=SW24-2
+Added Pin To Net: NetName=NetSW24_2 Pin=SW39-4
+Added Net: Name=NetSW24_2
+Added Pin To Net: NetName=NetSW25_2 Pin=SW25-2
+Added Pin To Net: NetName=NetSW25_2 Pin=SW40-4
+Added Net: Name=NetSW25_2
+Added Pin To Net: NetName=NetSW26_2 Pin=SW26-2
+Added Pin To Net: NetName=NetSW26_2 Pin=SW41-4
+Added Net: Name=NetSW26_2
+Added Pin To Net: NetName=NetSW27_2 Pin=SW27-2
+Added Pin To Net: NetName=NetSW27_2 Pin=SW42-4
+Added Net: Name=NetSW27_2
+Added Pin To Net: NetName=NetSW28_2 Pin=SW28-2
+Added Pin To Net: NetName=NetSW28_2 Pin=SW43-4
+Added Net: Name=NetSW28_2
+Added Pin To Net: NetName=NetSW29_2 Pin=SW29-2
+Added Pin To Net: NetName=NetSW29_2 Pin=SW44-4
+Added Net: Name=NetSW29_2
+Added Pin To Net: NetName=NetSW30_2 Pin=SW30-2
+Added Pin To Net: NetName=NetSW30_2 Pin=SW45-4
+Added Net: Name=NetSW30_2
+Added Pin To Net: NetName=NetSW31_2 Pin=SW31-2
+Added Pin To Net: NetName=NetSW31_2 Pin=SW46-4
+Added Net: Name=NetSW31_2
+Added Pin To Net: NetName=NetSW32_2 Pin=SW32-2
+Added Pin To Net: NetName=NetSW32_2 Pin=SW47-4
+Added Net: Name=NetSW32_2
+Added Pin To Net: NetName=NetSW33_2 Pin=SW33-2
+Added Pin To Net: NetName=NetSW33_2 Pin=SW48-4
+Added Net: Name=NetSW33_2
+Added Pin To Net: NetName=NetSW34_2 Pin=SW34-2
+Added Pin To Net: NetName=NetSW34_2 Pin=SW49-4
+Added Net: Name=NetSW34_2
+Added Pin To Net: NetName=NetSW35_2 Pin=SW35-2
+Added Pin To Net: NetName=NetSW35_2 Pin=SW50-4
+Added Net: Name=NetSW35_2
+Added Pin To Net: NetName=NetSW36_2 Pin=SW36-2
+Added Pin To Net: NetName=NetSW36_2 Pin=SW51-4
+Added Net: Name=NetSW36_2
+Added Pin To Net: NetName=NetSW37_2 Pin=SW37-2
+Added Pin To Net: NetName=NetSW37_2 Pin=SW52-4
+Added Net: Name=NetSW37_2
+Added Pin To Net: NetName=NetSW38_2 Pin=SW38-2
+Added Pin To Net: NetName=NetSW38_2 Pin=SW53-4
+Added Net: Name=NetSW38_2
+Added Pin To Net: NetName=NetSW39_2 Pin=SW39-2
+Added Pin To Net: NetName=NetSW39_2 Pin=SW54-4
+Added Net: Name=NetSW39_2
+Added Pin To Net: NetName=NetSW40_2 Pin=SW40-2
+Added Pin To Net: NetName=NetSW40_2 Pin=SW55-4
+Added Net: Name=NetSW40_2
+Added Pin To Net: NetName=NetSW41_2 Pin=SW41-2
+Added Pin To Net: NetName=NetSW41_2 Pin=SW56-4
+Added Net: Name=NetSW41_2
+Added Pin To Net: NetName=NetSW42_2 Pin=SW42-2
+Added Pin To Net: NetName=NetSW42_2 Pin=SW57-4
+Added Net: Name=NetSW42_2
+Added Pin To Net: NetName=NetSW43_2 Pin=SW43-2
+Added Pin To Net: NetName=NetSW43_2 Pin=SW58-4
+Added Net: Name=NetSW43_2
+Added Pin To Net: NetName=NetSW44_2 Pin=SW44-2
+Added Pin To Net: NetName=NetSW44_2 Pin=SW59-4
+Added Net: Name=NetSW44_2
+Added Pin To Net: NetName=NetSW45_2 Pin=SW45-2
+Added Pin To Net: NetName=NetSW45_2 Pin=SW60-4
+Added Net: Name=NetSW45_2
+Added Pin To Net: NetName=NetSW46_2 Pin=SW46-2
+Added Pin To Net: NetName=NetSW46_2 Pin=SW61-4
+Added Net: Name=NetSW46_2
+Added Pin To Net: NetName=NetSW47_2 Pin=SW47-2
+Added Pin To Net: NetName=NetSW47_2 Pin=SW62-4
+Added Net: Name=NetSW47_2
+Added Pin To Net: NetName=NetSW48_2 Pin=SW48-2
+Added Pin To Net: NetName=NetSW48_2 Pin=SW63-4
+Added Net: Name=NetSW48_2
+Added Pin To Net: NetName=NetSW50_2 Pin=SW50-2
+Added Pin To Net: NetName=NetSW50_2 Pin=SW64-4
+Added Net: Name=NetSW50_2
+Added Pin To Net: NetName=NetSW52_2 Pin=SW52-2
+Added Pin To Net: NetName=NetSW52_2 Pin=SW65-4
+Added Net: Name=NetSW52_2
+Added Pin To Net: NetName=NetSW53_2 Pin=SW53-2
+Added Pin To Net: NetName=NetSW53_2 Pin=SW66-4
+Added Net: Name=NetSW53_2
+Added Pin To Net: NetName=NetSW54_2 Pin=SW54-2
+Added Pin To Net: NetName=NetSW54_2 Pin=SW67-4
+Added Net: Name=NetSW54_2
+Added Pin To Net: NetName=NetSW56_2 Pin=SW56-2
+Added Pin To Net: NetName=NetSW56_2 Pin=SW68-4
+Added Net: Name=NetSW56_2
+Added Pin To Net: NetName=NetSW58_2 Pin=SW58-2
+Added Pin To Net: NetName=NetSW58_2 Pin=SW69-4
+Added Net: Name=NetSW58_2
+Added Pin To Net: NetName=NetSW59_2 Pin=SW59-2
+Added Pin To Net: NetName=NetSW59_2 Pin=SW70-4
+Added Net: Name=NetSW59_2
+Added Pin To Net: NetName=NetSW60_2 Pin=SW60-2
+Added Pin To Net: NetName=NetSW60_2 Pin=SW71-4
+Added Net: Name=NetSW60_2
+Added Pin To Net: NetName=NRST Pin=P1-3
+Added Pin To Net: NetName=NRST Pin=U1-7
+Added Net: Name=NRST
+Added Pin To Net: NetName=ROW_1 Pin=SW1-1
+Added Pin To Net: NetName=ROW_1 Pin=SW2-1
+Added Pin To Net: NetName=ROW_1 Pin=SW3-1
+Added Pin To Net: NetName=ROW_1 Pin=SW4-1
+Added Pin To Net: NetName=ROW_1 Pin=SW5-1
+Added Pin To Net: NetName=ROW_1 Pin=SW6-1
+Added Pin To Net: NetName=ROW_1 Pin=SW7-1
+Added Pin To Net: NetName=ROW_1 Pin=SW8-1
+Added Pin To Net: NetName=ROW_1 Pin=SW9-1
+Added Pin To Net: NetName=ROW_1 Pin=SW10-1
+Added Pin To Net: NetName=ROW_1 Pin=SW11-1
+Added Pin To Net: NetName=ROW_1 Pin=SW12-1
+Added Pin To Net: NetName=ROW_1 Pin=SW13-1
+Added Pin To Net: NetName=ROW_1 Pin=SW14-1
+Added Pin To Net: NetName=ROW_1 Pin=SW15-1
+Added Pin To Net: NetName=ROW_1 Pin=U1-8
+Added Net: Name=ROW_1
+Added Pin To Net: NetName=ROW_2 Pin=SW16-1
+Added Pin To Net: NetName=ROW_2 Pin=SW17-1
+Added Pin To Net: NetName=ROW_2 Pin=SW18-1
+Added Pin To Net: NetName=ROW_2 Pin=SW19-1
+Added Pin To Net: NetName=ROW_2 Pin=SW20-1
+Added Pin To Net: NetName=ROW_2 Pin=SW21-1
+Added Pin To Net: NetName=ROW_2 Pin=SW22-1
+Added Pin To Net: NetName=ROW_2 Pin=SW23-1
+Added Pin To Net: NetName=ROW_2 Pin=SW24-1
+Added Pin To Net: NetName=ROW_2 Pin=SW25-1
+Added Pin To Net: NetName=ROW_2 Pin=SW26-1
+Added Pin To Net: NetName=ROW_2 Pin=SW27-1
+Added Pin To Net: NetName=ROW_2 Pin=SW28-1
+Added Pin To Net: NetName=ROW_2 Pin=SW29-1
+Added Pin To Net: NetName=ROW_2 Pin=SW30-1
+Added Pin To Net: NetName=ROW_2 Pin=U1-9
+Added Net: Name=ROW_2
+Added Pin To Net: NetName=ROW_3 Pin=SW31-1
+Added Pin To Net: NetName=ROW_3 Pin=SW32-1
+Added Pin To Net: NetName=ROW_3 Pin=SW33-1
+Added Pin To Net: NetName=ROW_3 Pin=SW34-1
+Added Pin To Net: NetName=ROW_3 Pin=SW35-1
+Added Pin To Net: NetName=ROW_3 Pin=SW36-1
+Added Pin To Net: NetName=ROW_3 Pin=SW37-1
+Added Pin To Net: NetName=ROW_3 Pin=SW38-1
+Added Pin To Net: NetName=ROW_3 Pin=SW39-1
+Added Pin To Net: NetName=ROW_3 Pin=SW40-1
+Added Pin To Net: NetName=ROW_3 Pin=SW41-1
+Added Pin To Net: NetName=ROW_3 Pin=SW42-1
+Added Pin To Net: NetName=ROW_3 Pin=SW43-1
+Added Pin To Net: NetName=ROW_3 Pin=SW44-1
+Added Pin To Net: NetName=ROW_3 Pin=SW45-1
+Added Pin To Net: NetName=ROW_3 Pin=U1-10
+Added Net: Name=ROW_3
+Added Pin To Net: NetName=ROW_4 Pin=SW46-1
+Added Pin To Net: NetName=ROW_4 Pin=SW47-1
+Added Pin To Net: NetName=ROW_4 Pin=SW48-1
+Added Pin To Net: NetName=ROW_4 Pin=SW49-1
+Added Pin To Net: NetName=ROW_4 Pin=SW50-1
+Added Pin To Net: NetName=ROW_4 Pin=SW51-1
+Added Pin To Net: NetName=ROW_4 Pin=SW52-1
+Added Pin To Net: NetName=ROW_4 Pin=SW53-1
+Added Pin To Net: NetName=ROW_4 Pin=SW54-1
+Added Pin To Net: NetName=ROW_4 Pin=SW55-1
+Added Pin To Net: NetName=ROW_4 Pin=SW56-1
+Added Pin To Net: NetName=ROW_4 Pin=SW57-1
+Added Pin To Net: NetName=ROW_4 Pin=SW58-1
+Added Pin To Net: NetName=ROW_4 Pin=SW59-1
+Added Pin To Net: NetName=ROW_4 Pin=SW60-1
+Added Pin To Net: NetName=ROW_4 Pin=U1-11
+Added Net: Name=ROW_4
+Added Pin To Net: NetName=ROW_5 Pin=SW61-1
+Added Pin To Net: NetName=ROW_5 Pin=SW62-1
+Added Pin To Net: NetName=ROW_5 Pin=SW63-1
+Added Pin To Net: NetName=ROW_5 Pin=SW64-1
+Added Pin To Net: NetName=ROW_5 Pin=SW65-1
+Added Pin To Net: NetName=ROW_5 Pin=SW66-1
+Added Pin To Net: NetName=ROW_5 Pin=SW67-1
+Added Pin To Net: NetName=ROW_5 Pin=SW68-1
+Added Pin To Net: NetName=ROW_5 Pin=SW69-1
+Added Pin To Net: NetName=ROW_5 Pin=SW70-1
+Added Pin To Net: NetName=ROW_5 Pin=SW71-1
+Added Pin To Net: NetName=ROW_5 Pin=U1-24
+Added Net: Name=ROW_5
+Added Pin To Net: NetName=SWCLK Pin=P1-2
+Added Pin To Net: NetName=SWCLK Pin=U1-49
+Added Net: Name=SWCLK
+Added Pin To Net: NetName=SWDIO Pin=P1-1
+Added Pin To Net: NetName=SWDIO Pin=P1-5
+Added Pin To Net: NetName=SWDIO Pin=U1-46
+Added Net: Name=SWDIO
+Added Pin To Net: NetName=V_SENSE Pin=R31-2
+Added Pin To Net: NetName=V_SENSE Pin=R32-1
+Added Pin To Net: NetName=V_SENSE Pin=U1-14
+Added Net: Name=V_SENSE
+Added Pin To Net: NetName=VBUS Pin=C3-2
+Added Pin To Net: NetName=VBUS Pin=C4-2
+Added Pin To Net: NetName=VBUS Pin=C6-2
+Added Pin To Net: NetName=VBUS Pin=J1-1
+Added Pin To Net: NetName=VBUS Pin=R8-1
+Added Pin To Net: NetName=VBUS Pin=R27-2
+Added Pin To Net: NetName=VBUS Pin=U2-4
+Added Net: Name=VBUS
+Added Pin To Net: NetName=VBUS_SENSE Pin=R8-2
+Added Pin To Net: NetName=VBUS_SENSE Pin=R9-2
+Added Pin To Net: NetName=VBUS_SENSE Pin=U1-42
+Added Net: Name=VBUS_SENSE
+Added Class: Name=BTTKB TOP SHEET
+Added Class: Name=U_Battery Charging
+Added Class: Name=U_Key Matrix
+Added Class: Name=U_LDO
+Added Class: Name=U_vsense
+Added Differential Pair: Name=D
+Added Room: Name=BTTKB TOP SHEET
+Added Rule: Name=Schematic Supply Nets
+Added Rule: Name=Schematic Supply Nets_1
+Added Rule: Name=Schematic Supply Nets_2
